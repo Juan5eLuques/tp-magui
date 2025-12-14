@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nave Negocios</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <!-- Hamburger Menu (Mobile) -->
+      <button class="burger" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Logo -->
+      <a class="logo" href="#">
+        <picture>
+          <source srcset="https://navenegocios.ar/content/dam/galicia/nave/images/logo/LogoNave-Mobile.jpg" media="(max-width: 767px)">
+          <img src="https://navenegocios.ar/content/dam/galicia/nave/images/logo/Logo%20Nave.jpg" alt="Nave Negocios" class="logo__image">
+        </picture>
+      </a>
+
+      <!-- Navigation (Desktop) -->
+      <nav class="nav">
+        <a href="#medios-cobro">Medios de cobro</a>
+        <a href="#soluciones">Más soluciones</a>
+        <a href="#beneficios">Beneficios</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="header__cta">
+        <a class="btn btn--outline" href="#espacio">Espacio Nave</a>
+        <a class="btn btn--primary" href="#entrar">Entrar a Nave</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Vuelo de tu negocio -->
+    <section class="bienvenida">
+      <div class="container">
+        <h2 class="bienvenida__title">Te damos la bienvenida al vuelo de tu negocio</h2>
+        
+        <div class="bienvenida__cards">
+          <!-- Card 1 -->
+          <div class="card-feature">
+            <div class="card-feature__icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="48" height="48" rx="8" fill="#E4D7FF"/>
+                <path d="M24 12v24M12 24h24" stroke="#652BDF" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="card-feature__title">Elegí cuando acreditar tus ventas</h3>
+            <p class="card-feature__description">Lo hacés desde la plataforma Nave en pocos clicks.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card-feature">
+            <div class="card-feature__icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="48" height="48" rx="8" fill="#E4D7FF"/>
+                <path d="M16 28l8-8 8 8M16 20l8 8 8-8" stroke="#652BDF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="card-feature__title">Ganás más con costos bajos</h3>
+            <p class="card-feature__description">Los costos por cobro son bajos para que tu negocio crezca.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="card-feature">
+            <div class="card-feature__icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="48" height="48" rx="8" fill="#E4D7FF"/>
+                <path d="M24 16v16M16 24h16M20 20h8M20 28h8" stroke="#652BDF" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="card-feature__title">Vendés más con promos a tu medida</h3>
+            <p class="card-feature__description">Ofrecé nuestras promos cuando pagan en tu negocio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Historias que vuelan -->
+    <section class="historias">
+      <div class="container">
+        <div class="historias__card">
+          <div class="historias__content">
+            <h2 class="historias__title">Historias que vuelan</h2>
+            <p class="historias__description">Conocé a los comercios que eligen Nave todos los días 💜</p>
+          </div>
+          <div class="historias__cta">
+            <a href="#conocer" class="btn btn--white">Conocer más</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Medios de cobro -->
+    <section class="medios-cobro">
+      <div class="container">
+        <h2 class="medios-cobro__title">Encontrá el medio de cobro ideal</h2>
+        <p class="medios-cobro__subtitle">Elegí las opciones que mejor se ajustan a tu negocio.</p>
+
+        <!-- Card QR -->
+        <div class="medio-card">
+          <div class="medio-card__content">
+            <h3 class="medio-card__title">QR</h3>
+            <p class="medio-card__description">Ideal para cobrar en tu local o desde donde prefieras sin manejar efectivo.</p>
+            <a href="#qr" class="btn btn--primary">Conocer más</a>
+          </div>
+          <div class="medio-card__visual">
+            <img src="https://navenegocios.ar/content/dam/galicia/nave/images/home/img_qr.png" alt="QR Nave" class="medio-card__image">
+          </div>
+        </div>
+
+        <!-- Card Terminal -->
+        <div class="medio-card medio-card--reverse">
+          <div class="medio-card__content">
+            <h3 class="medio-card__title">Terminal Nave Point</h3>
+            <p class="medio-card__description">Aceptá pagos con tarjetas de débito y crédito en tu local de forma rápida y segura.</p>
+            <a href="#terminal" class="btn btn--primary">Conocer más</a>
+          </div>
+          <div class="medio-card__visual">
+            <img src="https://navenegocios.ar/content/dam/galicia/nave/images/home/img_terminal.png" alt="Terminal Nave Point" class="medio-card__image">
+          </div>
+          
+        </div>
+
+        <!-- Card Link de pago -->
+        <div class="medio-card">
+          <div class="medio-card__content">
+            <h3 class="medio-card__title">Link de pago</h3>
+            <p class="medio-card__description">La forma más fácil de vender por chat y redes sociales. Compartí el link y cobrá desde cualquier lugar.</p>
+            <a href="#link" class="btn btn--primary">Conocer más</a>
+          </div>
+          <div class="medio-card__visual">
+            <img src="https://navenegocios.ar/content/dam/galicia/nave/images/home/img_link.png" alt="Link de pago Nave" class="medio-card__image">
+          </div>
+        </div>
+
+        <!-- Card Tienda online -->
+        <div class="medio-card medio-card--reverse">
+          <div class="medio-card__content">
+            <h3 class="medio-card__title">Tienda online</h3>
+            <p class="medio-card__description">Ofrecé una experiencia de pago sin fricciones aceptando pagos con todos los medios de cobro.</p>
+            <a href="#tienda" class="btn btn--primary">Conocer más</a>
+          </div>
+          <div class="medio-card__visual">
+            <img src="https://navenegocios.ar/content/dam/galicia/nave/images/home/img_tiendaonline.png" alt="Tienda online Nave" class="medio-card__image">
+          </div>
+        </div>
+      </div>
+    </section>
+          </div>
+
+          <div class="hero__trust">
+            <div class="trust__item">
+              <span class="trust__kpi">+24/7</span>
+              <span class="trust__txt">Pagos y control</span>
+            </div>
+            <div class="trust__item">
+              <span class="trust__kpi">0 fricción</span>
+              <span class="trust__txt">Experiencia simple</span>
+            </div>
+            <div class="trust__item">
+              <span class="trust__kpi">Integrable</span>
+              <span class="trust__txt">Tienda online</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="device">
+            <div class="device__topbar"></div>
+            <div class="device__screen">
+              <div class="mock-card">
+                <div class="mock-card__row">
+                  <div class="dot dot--green"></div>
+                  <div>
+                    <div class="mock-title">Cobro aprobado</div>
+                    <div class="mock-sub">Transferencia inmediata</div>
+                  </div>
+                </div>
+                <div class="mock-amount">$ 12.450</div>
+                <div class="mock-tags">
+                  <span class="tag">QR</span>
+                  <span class="tag">Link</span>
+                  <span class="tag">POS</span>
+                </div>
+              </div>
+
+              <div class="mini-grid">
+                <div class="mini">
+                  <div class="mini__label">Ventas hoy</div>
+                  <div class="mini__value">$ 184.300</div>
+                </div>
+                <div class="mini">
+                  <div class="mini__label">Operaciones</div>
+                  <div class="mini__value">63</div>
+                </div>
+                <div class="mini">
+                  <div class="mini__label">Promos</div>
+                  <div class="mini__value">Activas</div>
+                </div>
+                <div class="mini">
+                  <div class="mini__label">Estado</div>
+                  <div class="mini__value">OK</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="blob blob--1"></div>
+          <div class="blob blob--2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logos / confianza -->
+    <section class="strip">
+      <div class="container strip__inner">
+        <p class="strip__text">Aceptá múltiples medios de pago y centralizá tu operación</p>
+        <div class="strip__logos" aria-hidden="true">
+          <span class="logo-pill">QR</span>
+          <span class="logo-pill">Link</span>
+          <span class="logo-pill">POS</span>
+          <span class="logo-pill">Checkout</span>
+          <span class="logo-pill">Promos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section__head">
+          <h2>Empezá en minutos</h2>
+          <p>Un flujo simple para cobrar, ver tus ventas y gestionar tu negocio.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <div class="step__num">1</div>
+            <h3>Ingresá</h3>
+            <p>Accedé desde tu home banking / panel y entrá a la plataforma.</p>
+          </article>
+          <article class="step">
+            <div class="step__num">2</div>
+            <h3>Elegí cómo cobrar</h3>
+            <p>QR, link de pago, POS o checkout para tu tienda online.</p>
+          </article>
+          <article class="step">
+            <div class="step__num">3</div>
+            <h3>Recibí y controlá</h3>
+            <p>Confirmación al instante y reportes para seguir tu operación.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soluciones -->
+    <section class="section section--soft" id="soluciones">
+      <div class="container">
+        <div class="section__head">
+          <h2>Soluciones para cada forma de vender</h2>
+          <p>Elegí los medios de cobro que mejor se adapten a tu negocio.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon">⌁</div>
+            <h3>Cobro con QR</h3>
+            <p>Aceptá pagos con QR y simplificá la experiencia en el local.</p>
+            <a class="card__link" href="#contacto">Quiero más info →</a>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">🔗</div>
+            <h3>Link de pago</h3>
+            <p>Cobrá por redes sociales o WhatsApp compartiendo un link.</p>
+            <a class="card__link" href="#contacto">Quiero más info →</a>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">▦</div>
+            <h3>POS / Point</h3>
+            <p>Aceptá tarjetas con un dispositivo y gestioná cuotas.</p>
+            <a class="card__link" href="#contacto">Quiero más info →</a>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">🛒</div>
+            <h3>Checkout online</h3>
+            <p>Integrá cobros en tu tienda con un checkout listo para usar.</p>
+            <a class="card__link" href="#contacto">Quiero más info →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <h2>Más control, menos fricción</h2>
+            <p class="lead-sm">
+              Centralizá ventas, conciliación y seguimiento en un panel claro.
+              Mejorá la cobranza y reducís errores operativos.
+            </p>
+
+            <ul class="checks">
+              <li>Panel con métricas y reportes</li>
+              <li>Pagos al instante y notificaciones</li>
+              <li>Promociones y beneficios (según disponibilidad)</li>
+              <li>Soporte y ayuda para empezar</li>
+            </ul>
+
+            <div class="cta-row">
+              <a class="btn btn--primary" href="#contacto">Hablar con alguien</a>
+              <a class="btn btn--ghost" href="#faq">Ver preguntas</a>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel__head">
+              <span class="panel__title">Resumen</span>
+              <span class="badge">Hoy</span>
+            </div>
+            <div class="panel__body">
+              <div class="metric">
+                <span class="metric__label">Ingresos</span>
+                <span class="metric__value">$ 184.300</span>
+              </div>
+              <div class="metric">
+                <span class="metric__label">Tickets</span>
+                <span class="metric__value">63</span>
+              </div>
+              <div class="metric">
+                <span class="metric__label">Promedio</span>
+                <span class="metric__value">$ 2.928</span>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="list">
+                <div class="list__item">
+                  <span class="dot dot--green"></span>
+                  <span>Cobro QR</span>
+                  <span class="muted">$ 8.200</span>
+                </div>
+                <div class="list__item">
+                  <span class="dot dot--purple"></span>
+                  <span>Link de pago</span>
+                  <span class="muted">$ 12.450</span>
+                </div>
+                <div class="list__item">
+                  <span class="dot dot--pink"></span>
+                  <span>Tarjeta</span>
+                  <span class="muted">$ 5.700</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--soft" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <h2>Preguntas frecuentes</h2>
+          <p>Respuestas rápidas para dudas comunes (podés editar todo).</p>
+        </div>
+
+        <div class="faq">
+          <details class="faq__item">
+            <summary>¿Esto es 100% estático?</summary>
+            <p>Sí: HTML + CSS. Si luego querés menú móvil con toggle, se puede agregar 10 líneas de JS opcionales.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>¿Puedo cambiar colores, tipografía y secciones?</summary>
+            <p>Totalmente. En <code>styles.css</code> tenés variables CSS para ajustar el look rápido.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary>¿Dónde pongo mis imágenes?</summary>
+            <p>Creá una carpeta <code>assets/</code> y reemplazá los placeholders (o agrego las etiquetas <code>&lt;img&gt;</code>).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="contact">
+          <div class="contact__copy">
+            <h2>¿Listo para publicarla?</h2>
+            <p class="lead-sm">
+              Esta plantilla está pensada para desplegarse fácil (Netlify, GitHub Pages, Vercel estático, etc.).
+            </p>
+            <ul class="checks">
+              <li>Responsive</li>
+              <li>Accesible (base)</li>
+              <li>Secciones reutilizables</li>
+            </ul>
+          </div>
+
+          <form class="contact__form" action="#" method="post">
+            <label>
+              Nombre
+              <input type="text" name="nombre" placeholder="Tu nombre" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="tu@email.com" />
+            </label>
+            <label>
+              Mensaje
+              <textarea name="mensaje" rows="4" placeholder="Contame qué necesitás..."></textarea>
+            </label>
+            <button class="btn btn--primary" type="submit">Enviar</button>
+            <p class="muted tiny">* Form de ejemplo (sin backend).</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <div class="brand brand--footer">
+          <span class="brand__logo" aria-hidden="true">N</span>
+          <span class="brand__name">Nave Negocios</span>
+        </div>
+        <p class="muted">
+          Landing estática (HTML + CSS). Reemplazá textos y links por los reales.
+        </p>
+      </div>
+
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Producto</h4>
+          <a href="#soluciones">Soluciones</a>
+          <a href="#beneficios">Beneficios</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer__col">
+          <h4>Soporte</h4>
+          <a href="#contacto">Contacto</a>
+          <a href="#">Términos</a>
+          <a href="#">Privacidad</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <span class="muted tiny">© <span id="y">2025</span> — Demo estática</span>
+    </div>
+  </footer>
+</body>
+</html>
